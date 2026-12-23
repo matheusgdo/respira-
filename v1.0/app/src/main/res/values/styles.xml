@@ -1,0 +1,12 @@
+<resources>
+    <style name="Respira" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#006C61</item>
+        <item name="android:windowBackground">#F3F6F2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">#F3F6F2</item>
+        <item name="android:statusBarColor">#F3F6F2</item>
+    </style>
+    <string name="description">Confirme o uso da bombinha e encerre os avisos de hoje.</string>
+</resources>
