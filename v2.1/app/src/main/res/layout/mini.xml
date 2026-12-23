@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/shell"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/shell"
+ android:gravity="center_vertical" android:paddingLeft="8dp" android:paddingRight="8dp" android:orientation="vertical" android:paddingVertical="7dp">
+ <LinearLayout android:layout_width="match_parent" android:layout_weight="1" android:layout_height="0dp" android:gravity="center" android:orientation="vertical">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/name" android:text="Bombinha" android:textStyle="bold" android:textSize="16sp" android:textColor="#FFFFFF" android:gravity="center" android:maxLines="1" android:ellipsize="end"/>
+  <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Hoje  ·  Pendente" android:textColor="#B5F2D7" android:textSize="12sp" android:gravity="center" android:maxLines="1" android:ellipsize="end"/>
+ </LinearLayout>
+ <TextView android:id="@+id/action" android:layout_width="match_parent" android:layout_height="43dp" android:layout_gravity="center_vertical" android:gravity="center" android:paddingHorizontal="3dp" android:maxLines="1" android:text="Já usei hoje" android:textSize="13sp" android:textStyle="bold" android:textColor="#123E40" android:background="@drawable/pill"/>
+</LinearLayout>
